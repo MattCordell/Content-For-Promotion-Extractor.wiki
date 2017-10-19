@@ -1,6 +1,6 @@
 ## Welcome to the Content-For-Promotion-Extractor wiki!
 
-###Initial Design Notes and Considerations:
+### Initial Design Notes and Considerations:
 Requirement to extract any variety of core components, in priority
 1. Concepts - All extension components related to a specific concept.
 2. Descriptions - Synonym improvements from an extensions, for existing concepts.
