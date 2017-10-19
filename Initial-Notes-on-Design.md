@@ -1,6 +1,6 @@
-Welcome to the Content-For-Promotion-Extractor wiki!
+# Welcome to the Content-For-Promotion-Extractor wiki!
 Initial Considerations:
-* Requirement to extract any variety of core components, in priority
+## Requirement to extract any variety of core components, in priority
 1. Concepts - All extension components related to a specific concept.
 2. Descriptions - Synonym improvements from an extensions, for existing concepts.
 3. Relationships - Improved concept definitions from extensions, for existing concepts.
