@@ -5,13 +5,12 @@ Initial Considerations:
 2. Descriptions - Synonym improvements from an extensions, for existing concepts.
 3. Relationships - Improved concept definitions from extensions, for existing concepts.
 
-Process will likely be:
+Process for concept extractions will likely be:
+Process relationships first and identify any dependencies (find dependencies, and add them too)
+ - get rels for concepts, and then check for any destintionIDs (or others) not on local module
+ - proceed to extract from concepts, rels and description
 
-
-
-	Process relationships first and identify any dependencies (find dependencies, and add them too)
-	"select from rels where sourceId in (extractList) and destinationId.module not in (modules available)
-	extract from concepts, rels and description
+Other process for Descriptions + Rels to be defined later.
 
 Input Arguments:
 1. Type of components Concepts|Descriptions|Relationships
