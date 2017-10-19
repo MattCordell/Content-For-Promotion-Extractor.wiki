@@ -1,4 +1,3 @@
-## Welcome to the Content-For-Promotion-Extractor wiki!
 
 ### Initial Design Notes and Considerations:
 Requirement to extract any variety of core components, in priority
