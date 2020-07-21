@@ -16,6 +16,8 @@ Input Arguments:
 1. Type of components Concepts|Descriptions|Relationships
 2. List of desired components for extraction
 3. TargetSnapshot
+
+To Be updated to Target Axioms - https://app.diagrams.net/#G1d02zsJWRIz8J_mI1X4_R2DJTsvQKCuOT
 4. Primary module
 5. Secondary module
 
